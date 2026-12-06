@@ -1,7 +1,7 @@
 # Lean formalization
 
 A self-contained **Lean 4** (no Mathlib) formalization of the semantic core of
-the metatheory in [`../docs/complexity-and-metatheory.md`](../docs/complexity-and-metatheory.md).
+the metatheory in the paper 'Defeasible Question-Raising and the Difference Hierarchy.'
 Everything here is machine-checked; the theorems contain no `sorry` and depend
 only on the standard axioms (`propext`, `Quot.sound`, and — where a positive fact
 is extracted from negative hypotheses — `Classical.choice`).
