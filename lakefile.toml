@@ -1,0 +1,6 @@
+name = "erotetic"
+version = "0.1.0"
+defaultTargets = ["Erotetic"]
+
+[[lean_lib]]
+name = "Erotetic"
